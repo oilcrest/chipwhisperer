@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 0  # OR "2" -> To retrieve the preceding commit.
       - name: Check_husky_bs_changed
         id: changed-husky
-        uses: tj-actions/changed-files@v41.0.0
+        uses: tj-actions/changed-files@v45.0.8
         with:
           files: |
             tests/test_husky.py
